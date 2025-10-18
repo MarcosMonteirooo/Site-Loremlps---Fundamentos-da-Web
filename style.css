@@ -1,0 +1,194 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Source Sans Pro', sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+  background: #2b150d;
+  color: #fff;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+header h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+
+header p {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+nav ul {
+  list-style: none;
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  padding: 0.6rem 1.2rem;
+  transition: 0.3s;
+}
+
+nav ul li a.active {
+  background: #d93964;
+  border-radius: 3px;
+}
+
+nav ul li a:hover {
+  background: #d93964;
+  border-radius: 3px;
+}
+
+/* Banner */
+.banner {
+  background: #d95934;
+  color: #fff;
+  text-align: center;
+  padding: 6rem 2rem;
+}
+
+.banner-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.banner h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.banner p {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* Serviços */
+.services {
+  display: flex;
+  justify-content: space-around;
+  padding: 4rem 2rem;
+  background: #fff;
+  text-align: center;
+}
+
+.service {
+  max-width: 300px;
+}
+
+.service i {
+  font-size: 2.8rem;
+  color: #703518;
+  margin-bottom: 1rem;
+}
+
+.service h3 {
+  margin: 1rem 0;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.service p {
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  background: #d93964;
+  color: #fff;
+  text-decoration: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 3px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #b82f52;
+}
+
+/* Extra */
+.extra {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: #fff;
+}
+
+.extra h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.extra .subtitle {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 3rem;
+}
+
+.extra-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.extra-grid div {
+  padding: 1rem;
+}
+
+.extra-grid h4 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.extra-grid p {
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+/* Rodapé */
+footer {
+  background: #2b150d;
+  color: #fff;
+  text-align: center;
+  padding: 3rem 2rem;
+}
+
+footer .social {
+  margin: 1rem 0;
+}
+
+footer .social a {
+  color: #fff;
+  margin: 0 0.6rem;
+  font-size: 1.3rem;
+  transition: 0.3s;
+}
+
+footer .social a:hover {
+  color: #d93964;
+}
+
+footer .copy {
+  font-size: 0.8rem;
+  opacity: 0.7;
+  margin-top: 1rem;
+}
+
+
+
